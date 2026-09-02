@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+fastapi
+uvicorn
+python-multipart
+pypdf
+python-dotenv
+google-generativeai
+pydantic
+pytest
+httpx
